@@ -1,0 +1,30 @@
+# Environments and Secrets
+.env
+.env.example
+!.env.example
+.venv
+venv/
+env/
+ENV/
+
+# Python Cache and Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDEs and Editors
+.vscode/
+.kiro/
+.idea/
+*.swp
+*.swo
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+uv.lock
+
+data/output/*
